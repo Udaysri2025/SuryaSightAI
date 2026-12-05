@@ -1,0 +1,6 @@
+{
+  "name": "SuryaSight AI",
+  "description": "Synthetic Visual Intelligence & Benchmarking Platform — Generate synthetic solar inspection imagery, author visual tasks, verify deterministic ground truth, and evaluate multimodal AI models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
